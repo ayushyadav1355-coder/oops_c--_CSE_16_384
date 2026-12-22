@@ -1,0 +1,1 @@
+//Implement a program using static members and friends function to illustrate share data and controlled access
